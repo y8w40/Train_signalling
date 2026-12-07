@@ -23,6 +23,8 @@ def hhmm_to_minutes(hhmm: str) -> int:
     """
     try:
         hh, mm = hhmm.split(":")
+        if len(hh) != 2 or len(mm) != 2:
+            raise ValueError("Invalid format")
         h, m = int(hh), int(mm)
     except (ValueError, AttributeError):
         raise ValueError(f"Invalid time {hhmm!r}, expected HH:MM")
@@ -99,10 +101,9 @@ def has_conflict(
         not (end + window < other_start  or  start - window > other_end)
     """
     for other_start, other_end in bookings.get(seg_key, []):
-        if not (end_min + window < other_start or start_min - window > other_end):
+        if not (end_min + window < other_start  or  start_min - window > other_end):
             return True
     return False
-
 
 def record_booking(
     bookings: Dict[Tuple[str, str], List[Tuple[int, int]]],
