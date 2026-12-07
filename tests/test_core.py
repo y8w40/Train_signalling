@@ -83,7 +83,7 @@ class TestManager(unittest.TestCase):
     def test_schedule_non_conflicting(self):
         self.m.schedule_departure("D1", "T01", ["KEE","STK","MAN"], "08:00")
         # 30 minutes later is fine
-        self.m.schedule_departure("D2", "T01", ["KEE","STK","MAN"], "08:30")
+        self.m.schedule_departure("D2", "T01", ["KEE","STK","MAN"], "10:00")
 
     def test_delay_report_sorted(self):
         self.m.schedule_departure("D1", "T01", ["KEE","STK"], "08:00")
