@@ -106,7 +106,7 @@ class TrafficManager:
             seg_key = (a, b)
             end = t + edge.travel_min
             if has_conflict(bookings, seg_key, t, end):
-                raise ValueError(f"Conflict on segment {a}->{b} at {depart_at}")
+                raise ValueError(f"Conflict on segment at {depart_at}")
             t = end
 
         # All clear: record and store.
