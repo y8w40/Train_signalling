@@ -3,7 +3,7 @@
 A Python desktop tool for defining a rail network, scheduling departures
 with automatic conflict detection, and computing shortest routes by distance.
 
-Built as coursework for [CSC_44102-2026-SEM1-A-Foundation-of-Programming-and-Software-Engineering]. Two front ends share one core:
+Built as coursework for [Assessment-CSC_44102-2026-SEM1-A-Foundation-of-Programming-and-Software-Engineering]. Two front ends share one core:
 - `cli.py` — text-based interface
 - `gui.py` — Tkinter interface
 
